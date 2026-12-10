@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Котополка</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="kicker">подоконник · дом 1</p>
+      <h1>Котополка</h1>
+      <p class="lead">Три кота уже выбрали место. Считаем только тех, кто записан в журнал.</p>
+    </div>
+    <p class="stamp">можно<br>гладить</p>
+  </header>
+
+  <div class="bar">
+    <div class="filters" role="group" aria-label="Фильтр по окрасу">
+      <button type="button" data-filter="all" class="is-on">Все</button>
+      <button type="button" data-filter="рыжий">Рыжие</button>
+      <button type="button" data-filter="другие">Не рыжие</button>
+    </div>
+    <p class="count">на полке <strong id="count">0</strong></p>
+  </div>
+
+  <main id="gallery" class="sill"></main>
+  <div class="wood" aria-hidden="true"></div>
+
+  <script src="cats.js"></script>
+</body>
+</html>
