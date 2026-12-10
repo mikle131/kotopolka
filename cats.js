@@ -17,6 +17,12 @@ const cats = [
     note: "Смотрит в окно, будто там птицы",
     coat: "white",
   },
+  {
+    name: "Барсик",
+    color: "рыжий",
+    note: "Сидит в коробке и не собирается вылезать",
+    coat: "barsik",
+  },
 ];
 
 const gallery = document.querySelector("#gallery");
